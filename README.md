@@ -2,15 +2,15 @@
 
 IQ Voice turns speech into text and pastes it into the app you’re typing in.
 
-[Download IQ Voice 3.5.2-iq.5 for Windows x64](https://iu.com.au/vault/files/premium/shared-files/download/IQ%20Wealth/IQ%20Wealth%20Supporting%20Files/iq-voice-setup-3.5.2-iq.5-user-windows-x64.exe) · [Premium Vault setup and use guide](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/)
+[Get IQ Voice 3.5.2-iq.5 for Windows in the Premium Vault](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/)
 
 ## Install
 
 For help with installation, paste the Premium Vault guide link into IQ Wealth with this request.
 
-> Please update IQ Voice using my signed-in browser. If the installer is already in Downloads, verify it and install it. Keep my settings and help me try one dictation.
+> Please read the Premium Vault guide “IQ Wealth agent guide to IQ Voice”. Download the Windows installer from its Zoho WorkDrive link, verify it and update IQ Voice. Keep my settings.
 
-IQ Wealth can use its connected IQ Browser to download the installer through your Premium IU session. If its web request opens a sign-in page, open the download link in the browser you use for IU. Once the file is in Downloads, ask IQ Wealth to finish the installation. The exact filename is `iq-voice-setup-3.5.2-iq.5-user-windows-x64.exe` (33,650,778 bytes, SHA-256 `68D6736572CB2EAE85AAA114875DF1E65ED408F809B6BC9F358232DC5F3650FE`).
+IQ Wealth can read the guide through IU Read Access and download the installer directly from its Zoho WorkDrive link. You can also open the guide, click **Download IQ Voice** and ask IQ Wealth to finish from Downloads. The installer needs no Zoho sign-in.
 
 To install it yourself, open the guide and run the Windows x64 installer linked there. The current release works on 64-bit Windows 10 or later and can use the CPU for ordinary dictation. Windows may show **Unknown publisher** for this unsigned installer.
 
