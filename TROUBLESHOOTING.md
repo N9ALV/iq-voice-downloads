@@ -2,7 +2,7 @@
 
 ## IQ Wealth says it cannot download the installer
 
-Open the [IQ Voice setup guide](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/) in the browser you use for IU and choose **Download IQ Voice**. IQ Wealth can do this through a connected, signed-in IQ Browser using its download tool. If you download it yourself, tell IQ Wealth “The installer is in Downloads. Please verify it and update IQ Voice.” If the signed-in browser still refuses the download, keep the exact message for support.
+Ask IQ Wealth to read **IQ Wealth agent guide to IQ Voice** through IU Read Access and download the Zoho WorkDrive link inside it. A sign-in page from an old installer link points to the former download route. You can also open the [Premium Vault guide](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/), choose **Download IQ Voice** and tell IQ Wealth “The installer is in Downloads. Please verify it and update IQ Voice.”
 
 ## The shortcut does nothing
 
