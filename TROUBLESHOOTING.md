@@ -18,7 +18,7 @@ Check the draft for words that have already appeared. Click where the text shoul
 
 ## Words only appear after I stop
 
-For live words inside an editor, enable **IQ Voice → Labs → Type as you speak**. The iq.3 Windows text service also works with iq.5. If you need to install the service or update an older one, select **Install the optional Windows text service** during setup, save any drafts and fully reopen the editors you dictate into. **Labs → Live text** controls the separate preview beside the recording animation.
+For live words inside an editor, enable **IQ Voice → Labs → Type as you speak**. The iq.3 Windows text service also works with the current release. If you need to install the service or update an older one, select **Install the optional Windows text service** during setup, save any drafts and fully reopen the editors you dictate into. **Labs → Live text** controls the separate preview beside the recording animation.
 
 Check **General → Advanced → Dictation → Speech engine** for the engine actually in use. Ordinary dictation works on CPU. Live typing needs GPU acceleration and a streaming model. For a first test, keep the cursor in the same text box until the finished words appear. If you switch apps while speaking, return to that box before stopping.
 
