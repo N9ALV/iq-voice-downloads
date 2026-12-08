@@ -2,7 +2,7 @@
 
 IQ Voice turns speech into text and pastes it into the app youâ€™re typing in.
 
-[Get IQ Voice 3.5.2-iq.5 for Windows in the Premium Vault](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/)
+[Get IQ Voice 3.7.0-iq.1 for Windows in the Premium Vault](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/)
 
 ## Install
 
@@ -35,6 +35,10 @@ For help choosing a shortcut or getting the transcript to paste, ask IQ Wealth â
 - **Ctrl+Alt+H** opens **History**. When History is enabled, you can recover a completed transcript there even if the final paste failed.
 
 If you switch apps while speaking, return to the original text box and cursor position before you stop. In Toggle mode, tap once to finish and wait for the final words. Check what is already in the draft before using **Ctrl+Alt+V**.
+
+## Speech models
+
+Parakeet Unified English remains the starting model for live English dictation. Cohere Transcribe 2 and Nano are optional downloads in the model picker. They deliver the finished text when you stop.
 
 ## Optional rewriting
 
