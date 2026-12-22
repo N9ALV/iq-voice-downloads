@@ -2,7 +2,7 @@
 
 IQ Voice turns speech into text and pastes it into the app you’re typing in.
 
-[Get IQ Voice 3.7.0-iq.1 for Windows in the Premium Vault](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/)
+[Get IQ Voice 3.9.1-iq.1 for Windows in the Premium Vault](https://iu.com.au/iq/app/docs/kb/guides/install-and-use-iq-voice/)
 
 ## Install
 
@@ -21,20 +21,26 @@ Open **IQ Voice** from the Start menu, allow microphone access when prompted and
 ## Use IQ Voice in IQ Wealth
 
 1. Open an IQ Wealth chat and click the message box.
-2. Hold **Ctrl+Space** while you speak, then release it. Keep the cursor in the message box while IQ Voice pastes the text.
+2. Use the shortcut shown in **IQ Voice → General**. Hold it while you speak and release it, or tap twice in Toggle mode. Keep the cursor in the message box while IQ Voice pastes the text.
 3. Review the text and send it when you’re ready. For a first try, say “Please summarise the main points of this chat.”
+
+In IQ Wealth X you can also click the microphone in the message box or press **Ctrl+Shift+M**. Stop with the same control and review your draft.
 
 For help choosing a shortcut or getting the transcript to paste, ask IQ Wealth “Help me check my IQ Voice settings and try another dictation.”
 
 ## Dictate
 
 - To dictate in another app, click the text field where you want the words to go.
-- **Ctrl+Space** by default. Hold it while you speak, then release to paste. If you prefer to tap once to start and again to stop, change **Shortcut mode** in **General**.
+- A fresh Windows installation uses **left Alt**. Updates keep the shortcut you chose, such as **Ctrl+Space**. Hold it while you speak, then release to paste. If you prefer to tap once to start and again to stop, change **Shortcut mode** in **General**.
 - **Escape** discards the recording while you’re still speaking.
 - **Ctrl+Alt+V** pastes the last finished dictation into the selected text box.
 - **Ctrl+Alt+H** opens **History**. When History is enabled, you can recover a completed transcript there even if the final paste failed.
 
 If you switch apps while speaking, return to the original text box and cursor position before you stop. In Toggle mode, tap once to finish and wait for the final words. Check what is already in the draft before using **Ctrl+Alt+V**.
+
+## Explain visually with Annotate
+
+Tap **F9** to begin a capture. Hold the shortcut to mark the screen while speaking, then release it. Tap again to finish. Copy the capture summary into your chosen IQ Wealth chat and ask the agent to inspect the saved contact sheet and frames. Some laptops use **Fn+F9**. The Premium Vault guide covers this workflow in more detail.
 
 ## Speech models
 
